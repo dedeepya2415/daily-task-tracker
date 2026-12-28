@@ -8,7 +8,7 @@ def add_task(task):
     print(f"Task added: {task}")
 
 def view_tasks():
-    print("\nDeveloper A - My Task List:")
+    print("\nMy Daily Task Tracker:")
 
     for index, task in enumerate(tasks, start=1):
         status = "Completed" if task["completed"] else "Pending"
